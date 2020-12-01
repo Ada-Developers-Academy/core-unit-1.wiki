@@ -59,9 +59,9 @@ Learn markdown supports div elements and inline HTML. This allows us to adjust t
 ```markdown
 <div style="text-align:center;">
 
-| <div style="width:100px;">item</div> | <div style="width:50px">price</div> |
-| ----------------------------------- | -----------------------------------  | 
-| ice cream |   $2  |
+| <div style="width:100px;">item</div> | <div style="width:50px">price</div>  |
+| -----------------------------------  | -----------------------------------  | 
+|              ice cream               |                $2                    |
 
 </div>
 ```
