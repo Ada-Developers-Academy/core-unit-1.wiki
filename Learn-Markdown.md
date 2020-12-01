@@ -25,6 +25,7 @@ There are different types of Learn challenges: multiple choice, checkbox, short 
 Multiple-choice questions require the student to select one option as their answer.
 
 ```markdown
+<!-- prettier-ignore-start -->
 ### !challenge
 
 * type: multiple-choice
@@ -58,6 +59,7 @@ Multiple-choice questions require the student to select one option as their answ
 <!-- !explanation - !end-explanation (markdown, students can see after answering correctly) -->
 
 ### !end-challenge
+<!-- prettier-ignore-end -->
 
 ```
 
