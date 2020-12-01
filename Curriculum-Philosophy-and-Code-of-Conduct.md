@@ -40,7 +40,7 @@ Our curriculum vision is to describe our curriculum as...
 
 ## OSS and Free Always
 
-As much as possible and is respectful, we should treat this as an open-source software project.
+Until someone tells us otherwise, this will be OSS under [the CC Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license
 
 ## Communication & Resources
 
