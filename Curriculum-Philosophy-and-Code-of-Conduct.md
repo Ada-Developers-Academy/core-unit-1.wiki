@@ -42,21 +42,6 @@ Our curriculum vision is to describe our curriculum as...
 
 As much as possible and is respectful, we should treat this as an open-source software project.
 
-### Editor Reviews
-
-Again, reviews on lessons are meant to serve our unified goal: committing to elevating the **quality and practicality** of this curriculum, the program it supports (Ada Developer Academy's core program), and [the mission it supports](https://adadevelopersacademy.org/organization/).
-
-In general, most editor comments can fit in one of these categories:
-
-1. Proofreading: grammar, spelling, readability, clarity, structure of a paragraph or two
-1. Accuracy: Is this code correct? Is this definition correct enough?
-1. Suggestions on lesson structure
-
-Reviewers and curriculum developers should prioritize feedback on proofreading and accuracy.
-
-- Each PR comment should reflect one thought
-- Each PR comment should try to be clear about what it observes, why it can improve, and a suggestion for how to improve it if possible
-
 ## Communication & Resources
 
 - [The core wiki](https://github.com/Ada-Developers-Academy/core-unit-1/wiki)
