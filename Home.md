@@ -25,7 +25,7 @@ Units are made up of several topics which are broken down further into lessons. 
 * [Pull Requests](https://github.com/Ada-Developers-Academy/core-unit-1/pulls)
 * [Issues](https://github.com/Ada-Developers-Academy/core-unit-1/issues) 
 * [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee)
-* [Slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA). 
+* [Slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA) 
 
 ## **Project Board**
 The project board displays all work contributed to curriculum development that will be managed by Audrey. It is split into 5 different columns:
@@ -44,22 +44,25 @@ Committee members will edit PRs containing lessons. Members are free to edit tow
 There are 3 roles reviewers can take for each PR:
 -   **Editor**: Proofreads, expands on explanations, wordsmith, sensitivity/respects, and honors Adies.
 -   **Question curators**: Creates questions based on learning goals and content in the lesson. Great for members short on time but looking to make a great impact.
--   **Visual curators**: Great for the visually inclined, dev twitter addicts, lovers of code snippets, designs, diagrams, or has a relevant picture/meme saved for YEARS that they're excited to share.
+-   **Visual curators**: Great for the visually inclined, dev Twitter addicts, lovers of code snippets, designs, diagrams, or has a relevant picture/meme saved for YEARS that they're excited to share.
 
-Note: Roles are **NOT** restrictive, one member can take on all 1 or all roles for a PR as long as they assign themselves to the relevant PR and issues. 
+**Note**: Roles are **NOT** restrictive, a member can take on 1 or all roles for a PR as long as they assign themselves to the relevant PR and issues.
 
 ### To start reviewing curriculum:
  -   **Step 1**: Browse the cards in the project board and issues, and choose your role.
-     -   Editors: Go to Project board and look for PRs in ‘Ready for Reviews’ and ‘In Review’ and assign yourself as ‘Reviewers’.
-     -   Question Curators: Look in Issues for creating Learn challenges for a lesson and assign yourself to this card.
-     -   Visual Curators: Look in Issues for adding Visuals for a lesson and assign yourself to this card.
+     -   **Editors**: Go to Project board and look for PRs in ‘Ready for Reviews’ and ‘In Review’ and assign yourself as ‘Reviewers’.
+     -   **Question Curators**: Look in Issues for creating Learn challenges for a lesson and assign yourself to this card.
+     -   **Visual Curators**: Look in Issues for adding Visuals for a lesson and assign yourself to this card.
 
  - **Step 2**: Review Work
-     -   Editors: Make as many comments and suggestions as you’d like. Once you are finished, please add a comment to the batch review and mark as:
-         -  ‘Approve’ - the lesson looks mostly great and ready for Simon and Audrey to review.
-         -   ‘Request Changes’ - If the lesson needs a complete rewrite and further discussion is required, Simon and I will take a look.   
-     - Question Curators: Add your Learn questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
-    - Visual Curators: Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+     -   **Editors**: Make as many comments and suggestions as you’d like. Once you are finished, please add a comment to the batch review and mark as:
+         -  **‘Approve’** (default) - the lesson looks mostly great and ready for Simon and Audrey to review.
+         -  **‘Request Changes’** - If the lesson needs a complete rewrite and further discussion is required, Simon and I will take a look.
+   
+     - **Question Curators:** Add Learn questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+    - **Visual Curators:** Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+
+**Important Note**: PRs must be **approved** for changes by 2 reviewers before moving onto the next step, review by Simon or Audrey   
 
 
 
