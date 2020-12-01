@@ -38,6 +38,16 @@ Our curriculum vision is to describe our curriculum as...
 - "This program paves the way for structural change"
 - "... Transformed lives and families, giving tools to help people be financially stable."
 
+Our attitude towards structuring curriculum is...
+
+- Motivate students with problems that are: relevant to their lived experiences and realistic in software dev.
+  - **Relevant is more important than realistic.**
+- Teach the conceptual approach first.
+  - Students will be able to drive better if they understand the route we're taking ahead of time.
+- Then teach how to practically solve the problem.
+  - Give directions to the correct solution; if a direction is left out, it should be intentional, and likely expressed.
+- Rehearse this enough until learners can start making unique solutions themselves.
+
 ## OSS and Free Always
 
 Until someone tells us otherwise, this will be OSS under [the CC Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license
