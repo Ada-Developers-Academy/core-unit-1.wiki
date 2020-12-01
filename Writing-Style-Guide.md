@@ -73,10 +73,18 @@ There are three kinds of lessons:
     * Best for teaching or introducing knowledge for 1-5 specific LGs.
     * Great at the "Knowledge," "Understanding," and "Applying" levels of Bloom's Taxonomy.
     * Content Lessons will have 0+ sections that are either focused on teaching a concept, or guided directions for implementing something.
-2. Exercises
+2. Practice (Exercises) and Activities
     * Best for reinforcing knowledge or practicing a skill for 1-5 specific LGs.
     * Great at the "Knowledge," "Understanding," and "Applying" levels of Bloom's Taxonomy.
     * Exercises will have 1+ sections that outline the expectations, how someone knows they've met the expectations, and the directions to lead to that goal.
+
+As per our curriculum philosophy:
+
+- Motivate students with problems that are: relevant to their lived experiences and realistic in software dev. Relevant is more important than realistic.
+- Teach the conceptual approach first.
+- Then teach how to practically solve the problem.
+  - Then give directions to the correct solution.
+- Rehearse this enough until learners can start making unique solutions themselves.
 
 ### Structuring a Content Lesson
 
