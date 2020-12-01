@@ -1,3 +1,11 @@
+## Think, Pair, Share
+
+When a student needs to come to a specific conclusion, consider using "think, pair, share."
+
+- Think: Give them individual time to consider a solution themselves. This should be on the shorter end (long enough to come to at least one conclusion)
+- Pair: Ask them to discuss in small groups
+- Share: Discuss in large groups
+
 ## Figure Out the True Question
 
 Correctly determining the "true question" of a question of a learner can help save time and breath.
