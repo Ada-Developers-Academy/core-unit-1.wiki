@@ -54,15 +54,19 @@ Our goal is
 ```
 
 ## Tables
-Learn markdown supports div elements and inline HTML, especially for formatting tables like so: 
-
+Learn markdown supports div elements and inline HTML. This allows us to adjust the width and height of table columns like so:
 
 ```markdown
-| <div style="width:290px">test</div> | <div style="width:20px">value</div> |
-| ----------------------------------- | ---- |
-| test_case          | 2 |
+<div style="text-align:center;">
 
+| <div style="width:100px;">item</div> | <div style="width:50px">price</div> |
+| ----------------------------------- | -----------------------------------  | 
+| ice cream |   $2  |
+
+</div>
 ```
+Feel free to use markdown preview apps like [Markdown Live Preview](https://markdownlivepreview.com/) to test table stylings.
+                  
 
 ## Prettier Ignore for Challenges
 Learn syntax requires bullet points to be `*`, and Prettier formats bullet points to `-`. Use this syntax around challenges and we'll format all other text.
