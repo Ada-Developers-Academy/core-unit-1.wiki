@@ -19,13 +19,18 @@ Units are made up of several topics which are broken down further into lessons. 
 
 **Simon will produce PRs based on a topic. Reviewees will then produce batch reviews on lessons inside of PRs.**
 
-## __Primary Committee Resources__
+## __Primary Committee Tools__
 
 * [Project Board](https://github.com/Ada-Developers-Academy/core-unit-1/projects)
 * [Pull Requests](https://github.com/Ada-Developers-Academy/core-unit-1/pulls)
 * [Issues](https://github.com/Ada-Developers-Academy/core-unit-1/issues) 
 * [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee)
 * [Slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA) 
+
+## __Writing and Markdown Guides__
+* [Writing Style Guide](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Writing-Style-Guide)
+* [Learn Markdown](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Learn-Markdown)
+* [Writing Copy Pastes](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Writing-Copy-Pastes)
 
 ## **Project Board**
 The project board displays all work contributed to curriculum development that will be managed by Audrey. It is split into 5 different columns:
@@ -39,11 +44,12 @@ The project board displays all work contributed to curriculum development that w
 
 ## __How to Contribute__
 
-Committee members will edit PRs containing lessons. Members are free to edit towards their interests and according to their time commitment.   
+Committee members will edit PRs containing lessons. Members are free to edit towards their interests and according to their time commitment.
   
 There are 3 roles reviewers can take for each PR:
--   **Editor**: Proofreads, expands on explanations, wordsmith, sensitivity/respects, and honors Adies.
--   **Question curators**: Creates questions based on learning goals and content in the lesson. Great for members short on time but looking to make a great impact.
+-   **Editor**: Proofreads, expands on explanations, wordsmith, sensitivity/respects, and honors Adies. References the [Writing and Markdown guides](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Home/_edit#writing-and-markdown-guides) often.
+-   **Question curators**: Creates questions based on learning goals and content in the lesson. Great for members short on time but looking to make a great impact. References the [Learn Markdown](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Learn-Markdown)
+often. 
 -   **Visual curators**: Great for the visually inclined, dev Twitter addicts, lovers of code snippets, designs, diagrams, or has a relevant picture/meme saved for YEARS that they're excited to share.
 
 **Note**: Roles are **NOT** restrictive, a member can take on 1 or all roles for a PR as long as they assign themselves to the relevant PR and issues.
