@@ -66,8 +66,8 @@ often.
      -   **Editors**: Make as many comments and suggestions as you’d like. Once you are finished, please add a comment to the batch review and mark as:
          -  **‘Approved’** (default) - the lesson looks mostly great and ready for Simon and Audrey to review.
          -  **‘Request Changes’** - If the lesson needs a complete rewrite and further discussion is required, Simon and I will take a look.
-     - **Question Curators:** Add questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
-    - **Visual Curators:** Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+     -   **Question Curators:** Add questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+     -   **Visual Curators:** Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
 
 **Important Note**: PRs must be **approved** for changes by 2 reviewers before moving onto the next step, review by Simon or Audrey   
 
