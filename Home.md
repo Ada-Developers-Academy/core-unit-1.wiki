@@ -35,8 +35,8 @@ Units are made up of several topics which are broken down further into lessons. 
 ## **Project Board**
 The project board displays all work contributed to curriculum development that will be managed by Audrey. It is split into 5 different columns:
 
-* **In Development**: describes lessons in PR that are still in the writing/brainstorming stage that could use a suggestion or two. 
-* **Ready for Review**: PR consisting of lessons ready to be reviewed. 
+* **In Development**: describes lessons in PR that are still in the writing/brainstorming stage. We would love for reviewers to add some content suggestions as comments.
+* **Ready for Review**: PRs consisting of lessons ready to be reviewed. 
 * **In Review**: PR currently being reviewed. Refer to the assignee photo to see who the reviewer is. In order to move onto the next step, **two** reviewers must approve the PR for changes to be merged.
 * **Needs Magician Review**: The last step before merging into Main. Simon or Audrey will discuss reviews and/or merge in changes.
 * **In Main**: PRs merged into main
@@ -56,16 +56,17 @@ often.
 
 ### To start reviewing curriculum:
  -   **Step 1**: Browse the cards in the project board and issues, and choose your role.
-     -   **Editors**: Go to Project board and look for PRs in ‘Ready for Reviews’ and ‘In Review’ and assign yourself as ‘Reviewers’.
-     -   **Question Curators**: Look in Issues for creating Learn challenges for a lesson and assign yourself to this card.
+     -   **Editors**: Go to Project board and look for PRs in ‘**Ready for Reviews**’, ‘**In First Review**’, '**In Second Review**' and assign yourself under ‘_Assignees_’. 
+            - If you'd like to be the first reviewer of a PR, move the card from 'Ready for Review' to 'In First Review'. 
+            - If you'd like to be the second reviewer of a PR, move a card from 'In First Review' to 'In Second Review'. 
+     -   **Question Curators**: Look in Issues for creating questions for a lesson and assign yourself to this card.
      -   **Visual Curators**: Look in Issues for adding Visuals for a lesson and assign yourself to this card.
 
  - **Step 2**: Review Work
      -   **Editors**: Make as many comments and suggestions as you’d like. Once you are finished, please add a comment to the batch review and mark as:
-         -  **‘Approve’** (default) - the lesson looks mostly great and ready for Simon and Audrey to review.
+         -  **‘Approved’** (default) - the lesson looks mostly great and ready for Simon and Audrey to review.
          -  **‘Request Changes’** - If the lesson needs a complete rewrite and further discussion is required, Simon and I will take a look.
-   
-     - **Question Curators:** Add Learn questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+     - **Question Curators:** Add questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
     - **Visual Curators:** Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
 
 **Important Note**: PRs must be **approved** for changes by 2 reviewers before moving onto the next step, review by Simon or Audrey   
