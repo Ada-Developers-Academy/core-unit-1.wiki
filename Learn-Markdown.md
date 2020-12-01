@@ -1,5 +1,5 @@
 # Learn
-Learn is a learning management system where lessons will be published. Each lesson will have `Callouts` and `Check for Understanding` sections where Learn markdown must be used. For reviewers taking on the **question curator** or **editor** role, please copy and paste the relevant markdown below to suit the needs of a lesson. 
+Learn is a learning management system where lessons will be published. Learn has its own markdown which we will utilize for 'Callouts' and 'Check for Understanding' sections of a lesson. For reviewers taking on the **question curator** or **editor** role, please copy and paste the relevant markdown below to suit the needs of a lesson. 
 
 ## Callouts
 Callouts are sections of text that are highlighted to emphasize an important fact, best practice, etc. Anytime the word **"Callout"** appears in a lesson, edit that section to use the Callout markdown. 
