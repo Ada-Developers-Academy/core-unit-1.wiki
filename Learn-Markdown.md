@@ -21,7 +21,7 @@ Challenges are **questions** we will include at the end of every lesson in the `
 
 There are different types of Learn challenges: multiple choice, checkbox, short answer, number, and paragraph
 
-## Multiple Choice
+### Multiple Choice
 Multiple-choice questions require the student to select one option as their answer.
 
 ```markdown
@@ -61,7 +61,7 @@ Multiple-choice questions require the student to select one option as their answ
 
 ```
 
-## Checkbox questions
+### Checkbox questions
 Checkbox questions require students to check multiple options to be their answer.
 
 ```markdown
@@ -101,7 +101,7 @@ Checkbox questions require students to check multiple options to be their answer
 
 ```
 
-## Short Answer
+### Short Answer
 Short answer questions require students to enter one or two sentences as their answer. 
 
 ```markdown
@@ -137,7 +137,7 @@ Short answer questions require students to enter one or two sentences as their a
 ### !end-challenge
 
 ```
-## Number
+### Number
 Number questions require a student to enter a number as their answer.
 
 ```markdown
@@ -175,7 +175,7 @@ Number questions require a student to enter a number as their answer.
 
 ```
 
-## Paragraph
+### Paragraph
 Paragraph questions require a student to enter their answer in multiple sentences. 
 
 ```markdown
