@@ -2,7 +2,7 @@
 
 This repo is where **Unit 1** of Ada's new Python curriculum will live.
 
-__The Team__:
+## __The Team__
 
 * Merge Magicians: [@Simon](https://github.com/tildeee) and [@Audrey](https:/github.com/audreyandoy)
 * Kanboard Maintainee: [@Audrey](https:/github.com/audreyandoy)
@@ -19,11 +19,15 @@ Units are made up of several topics which are broken down further into lessons. 
 
 **Simon will produce PRs based on a topic. Reviewees will then produce batch reviews on lessons inside of PRs.**
 
-## __Curriculum Tools__
+## __Primary Committee Resources__
 
-The committee will utilize this repository's project board, PRs, [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee), and issues to organize and claim tasks. Each PR will need to be reviewed by at least **two** reviewees. 
+* [Project Board](https://github.com/Ada-Developers-Academy/core-unit-1/projects)
+* [Pull Requests](https://github.com/Ada-Developers-Academy/core-unit-1/pulls)
+* [Issues](https://github.com/Ada-Developers-Academy/core-unit-1/issues) 
+* [Review Commit Code of Conduct and Expectations Guide](https://github.com/Ada-Developers-Academy/core/wiki/Core-Curriculum-Review-Committee)
+* [Slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA). 
 
-### **Project Board**
+## **Project Board**
 The project board displays all work contributed to curriculum development that will be managed by Audrey. It is split into 5 different columns:
 
 * **In Development**: describes lessons in PR that are still in the writing/brainstorming stage that could use a suggestion or two. 
@@ -35,13 +39,30 @@ The project board displays all work contributed to curriculum development that w
 
 ## __How to Contribute__
 
+Committee members will edit PRs containing lessons. Members are free to edit towards their interests and according to their time commitment.   
+  
+There are 3 roles reviewers can take for each PR:
+-   **Editor**: Proofreads, expands on explanations, wordsmith, sensitivity/respects, and honors Adies.
+-   **Question curators**: Creates questions based on learning goals and content in the lesson. Great for members short on time but looking to make a great impact.
+-   **Visual curators**: Great for the visually inclined, dev twitter addicts, lovers of code snippets, designs, diagrams, or has a relevant picture/meme saved for YEARS that they're excited to share.
 
-To start reviewing curriculum:
-1. First check the organization kanban board to check which PR's are available in the **In first review** or **In second review** columns.
-2. Select a card, move it to 'In first review' (this may change depending on permissions of committee members). 
-       - Feel free to spark conversation in comments about the content within a lesson. Audrey and Simon will respond once PR is in 'Magician Review'. 
-3. Once finished with batch review, move Kanban card to 'In Second Review' to notify other committee members that you are finished. 
-4. Keep in touch in the C15 curriculum review [slack](https://join.slack.com/t/c15curriculumreview/shared_invite/zt-ixfcbozb-BDjJvGzsMIMK8Bzvuj2QiA). Feel free to share questions, comments, concerns, and ideas you'd like to share with the committee.
+Note: Roles are **NOT** restrictive, one member can take on all 1 or all roles for a PR as long as they assign themselves to the relevant PR and issues. 
+
+### To start reviewing curriculum:
+ -   **Step 1**: Browse the cards in the project board and issues, and choose your role.
+     -   Editors: Go to Project board and look for PRs in ‘Ready for Reviews’ and ‘In Review’ and assign yourself as ‘Reviewers’.
+     -   Question Curators: Look in Issues for creating Learn challenges for a lesson and assign yourself to this card.
+     -   Visual Curators: Look in Issues for adding Visuals for a lesson and assign yourself to this card.
+
+ - **Step 2**: Review Work
+     -   Editors: Make as many comments and suggestions as you’d like. Once you are finished, please add a comment to the batch review and mark as:
+         -  ‘Approve’ - the lesson looks mostly great and ready for Simon and Audrey to review.
+         -   ‘Request Changes’ - If the lesson needs a complete rewrite and further discussion is required, Simon and I will take a look.   
+     - Question Curators: Add your Learn questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+    - Visual Curators: Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+
+
+
 
 
 
