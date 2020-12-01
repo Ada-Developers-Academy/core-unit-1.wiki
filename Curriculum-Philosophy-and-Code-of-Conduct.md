@@ -12,7 +12,31 @@ Extending our CoC, we also explicitly prioritize the voices of underrepresented 
 
 Work done through the Core Curriculum Review Committee should reflect the mission, values, guides, rules, patterns, and alignment [outlined in the rest of the core wiki](https://github.com/Ada-Developers-Academy/core/wiki).
 
+The high-level learning goals for this curriculum are to gain skills in how to...
+
+1. Learn how to learn
+1. Write Code
+1. Debug Code
+1. Communicate About Code
+1. Practice practical career preparation
+1. Build an inclusive tech community
+
+Our curriculum is... / When we develop curriculum, we want it to be...
+
+- Accessible
+- Fun
+- Every topic has clear relevance to a bigger topic or goal
+- Self-sufficient as a document
+- Empowering, respectful, and gentle
+- Collaboratively and democratically developed
+
 Something to explicitly name is that **the learning goals for the curriculum has currently largely been determined** through a combination of research with alum, company partners, educators, hiring managers, and other curricula. Suggestions for topics to teach is discouraged.
+
+Our curriculum vision is to describe our curriculum as...
+
+- "Captures not only facts about programming, but deeper thinking"
+- "This program paves the way for structural change"
+- "... Transformed lives and families, giving tools to help people be financially stable."
 
 ## OSS and Free Always
 
