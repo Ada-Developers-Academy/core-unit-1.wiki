@@ -50,7 +50,7 @@ There are 3 roles reviewers can take for each PR:
 -   **Editor**: Proofreads, expands on explanations, wordsmith, sensitivity/respects, and honors Adies. References the [Writing and Markdown guides](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Home/_edit#writing-and-markdown-guides) often.
 -   **Question curators**: Creates questions based on learning goals and content in the lesson. Great for members short on time but looking to make a great impact. References the [Learn Markdown](https://github.com/Ada-Developers-Academy/core-unit-1/wiki/Learn-Markdown)
 often. 
--   **Visual curators**: Great for the visually inclined, dev Twitter addicts, lovers of code snippets, designs, diagrams, or has a relevant picture/meme saved for YEARS that they're excited to share.
+-   **Visual curators**: Great for the visually inclined, dev Twitter addicts, lovers of code snippets, designs, diagrams, or has a relevant picture/meme saved for YEARS that they're excited to share. Uses citation format to credit sources outside of Ada.
 
 **Note**: Roles are **NOT** restrictive, a member can take on 1 or all roles for a PR as long as they assign themselves to the relevant PR and issues.
 
@@ -67,12 +67,27 @@ often.
          -  **‘Approved’** (default) - the lesson looks mostly great and ready for Simon and Audrey to review.
          -  **‘Request Changes’** - If the lesson needs a complete rewrite and further discussion is required, Simon and I will take a look.
      -   **Question Curators:** Add questions as a ‘comment’ in pull request batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
-     -   **Visual Curators:** Add visuals as a ‘comment’ in PR batch review. Move card from ‘In Development’ to ‘Ready for Magician Review’.
+     -   **Visual Curators:** Add visuals as a ‘comment’ in PR batch review. If a visual is from an external source see citation format below. Move card from ‘In Development’ to ‘Ready for Magician Review’.
 
 **Important Note**: PRs must be **approved** for changes by 2 reviewers before moving onto the next step, review by Simon or Audrey   
 
 
 
+## __Citation Format__
+
+Please credit all diagrams, visuals, videos, GIFs, memes, etc to its source using inline citation and alt text in Markdown or HTML.
+
+**Markdown**
+
+`[short description](source: linktoresource)`
+
+**HTML**
+
+`<img src="link" alt="short description of photo" width="custom size" height="custom size" /> `
+
+Example: 
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Mount_Rainier_from_west.jpg" alt="Photo of the west side of Mt. Rainier" width="300px" height="300px" /> (source: [wikipedia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Mount_Rainier_from_west.jpg))
 
 
 
