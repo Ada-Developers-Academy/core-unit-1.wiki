@@ -71,11 +71,27 @@ often.
 
 **Important Note**: PRs must be **approved** for changes by 2 reviewers before moving onto the next step, review by Simon or Audrey   
 
+## __Visuals Guide__
+
+All visuals must follow [Web Accessibility Principles](https://webaim.org/resources/quickref/) and use inline citation. Lesson visuals can be:
+
+* Diagrams
+     - Self-made diagrams are encouraged
+     - Color is highly encouraged, so color combinations follow web accessibility principles. You can use the [contrast checker tool](https://contrastchecker.online/) to check if your color combinations offer enough contrast for readability. 
+* Images/Memes
+     - Can be added via pull request to the /images folder
+     - Keep widths and height of images to be under 400px. 
+* Gifs
+     - Must not have too many moving parts or text next to moving parts
+* Videos
+     - Embed using iframe: `<iframe src="url" title="description">`
+     - Must have the ability to stop or pause
+     - Subtitles highly encouraged
 
 
 ## __Citation Format__
 
-Please credit all diagrams, visuals, videos, GIFs, memes, etc to its source using inline citation and alt text in Markdown or HTML.
+Please credit visuals to its source using inline citation and alt text in Markdown or HTML.
 
 **Markdown**
 
