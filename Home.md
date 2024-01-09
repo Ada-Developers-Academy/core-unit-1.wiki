@@ -95,7 +95,7 @@ Please credit visuals to its source using inline citation and alt text in Markdo
 
 **Markdown**
 
-`[short description](source: linktoresource)`
+`(source: [short description](linktoresource))`
 
 **HTML**
 
@@ -103,7 +103,9 @@ Please credit visuals to its source using inline citation and alt text in Markdo
 
 Example: 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Mount_Rainier_from_west.jpg" alt="Photo of the west side of Mt. Rainier" width="300px" height="300px" /> (source: [wikipedia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Mount_Rainier_from_west.jpg))
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Mount_Rainier_from_west.jpg" alt="Photo of the west side of Mt. Rainier" width="300px" height="300px" />  
+
+(source: [wikipedia](https://upload.wikimedia.org/wikipedia/commons/e/eb/Mount_Rainier_from_west.jpg))
 
 
 
