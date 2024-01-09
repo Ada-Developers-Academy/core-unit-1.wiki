@@ -73,6 +73,8 @@ often.
 
 ## __Visuals Guide__
 
+> This guide has been migrated to [Confluence](https://adadevelopersacademy.atlassian.net/wiki/spaces/AHP/pages/807862273/Visuals+Guide). This version is no longer maintained.
+
 All visuals must follow [Web Accessibility Principles](https://webaim.org/resources/quickref/) and use inline citation. Lesson visuals can be:
 
 * Diagrams
